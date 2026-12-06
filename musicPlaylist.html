@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewpoint" content="width=device, initial-scale=1.0">
+    <title>Music Playlist Manager</title>
+    <link rel="stylesheet" href="musicPlaylist.css">
+</head> 
+
+<body>
+
+    <header>
+        <h1>My Music Playlist</h1>
+        <p>Organize and manage your favorite songs</p>
+    </header>
+
+    <main>
+
+        <section class="add-song">
+            <h2>Add a Song</h2>
+
+            <input type="text" id="songTitle"
+                placeholder="Song Title">
+            
+            <input type="text" id="artist"
+                placeholder="Artist">
+
+            <select id="mood">
+                <option value="">Select Mood</option>
+                <option value="Happy">Happy</option>
+                <option value="Sad">Sad</option>
+                <option value="Chill">Chill</option>
+                <option value="Focus">Focus</option>
+            </select>
+
+            <button onclick="addSong()">Add Song</button>
+        </section>
+
+        <section class="playlist">
+            <h2>Your Playlist</h2>
+
+            <input type="text" id="search"
+                placeholder="Search by song or artist"
+                oninput="displaySongs()">
+
+            <select id="filterMood" onchange="displaySongs()">
+                <option value="All">All Moods</option>
+                <option value="Happy">Happy</option>
+                <option value="Sad">Sad</option>
+                <option value="Chill">Chill</option>
+                <option value="Focus">Focus</option>
+            </select>
+                
+            <button onclick="shuffleSongs()">Shuffle Playlist</button>
+
+
+            <div id="songList"></div>
+
+        </section>
+    </main>
+
+    <script src="musicPlaylist.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: rgb(196, 193, 198);
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background-color: #242424;
+}
+
+header h1 {
+    color: azure;
+    margin-bottom: 12px;
+}
+
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: #242424;
+    padding: 25px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: azure;
+}
+
+input, select {
+    width: 90%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 7px;
+    background-color: #353535;
+    color: white;
+}
+
+button {
+    padding: 10px 15px;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 9px;
+}
+
+button:hover {
+    background-color: #c0c3c0;
+}
+
+#songList {
+    margin-top: 20px;
+}
+
+.song {
+    background-color: #353535;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+    }
+}
+
+.song button {
+    margin-right: 12px;
+    margin-bottom: 5px;
+}
+
+.song button:last-child {
+    margin-right: 0;
+}
+
+.song {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.song h3,.song p {
+    width: 100%;
+}
+
+.remove-button {
+    background-color: #e11d48;
+}
+
+.remove-button:hover {
+    background-color: #be123c;
+}
+
+.favorite-button {
+    background-color: #facc15;
+}
+
+.favorite-button:hover {
+    background-color: #e5a000;
+}
